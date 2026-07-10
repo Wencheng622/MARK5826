@@ -1,0 +1,40 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  background-color: #fbfaf7;
+}
+
+::-webkit-scrollbar {
+  width: 10px;
+}
+::-webkit-scrollbar-track {
+  background: transparent;
+}
+::-webkit-scrollbar-thumb {
+  background-color: #d5f9e6;
+  border-radius: 999px;
+}
+
+@layer components {
+  .card {
+    @apply bg-white rounded-4xl shadow-card border border-ink-100/70;
+  }
+  .btn-primary {
+    @apply inline-flex items-center justify-center gap-2 rounded-2xl bg-brand-500 px-5 py-3 font-bold text-white shadow-pop transition active:translate-y-[2px] active:shadow-none hover:bg-brand-600;
+  }
+  .btn-secondary {
+    @apply inline-flex items-center justify-center gap-2 rounded-2xl bg-white px-5 py-3 font-bold text-brand-700 shadow-pop border-2 border-brand-100 transition active:translate-y-[2px] active:shadow-none hover:bg-brand-50;
+  }
+  .btn-sunset {
+    @apply inline-flex items-center justify-center gap-2 rounded-2xl bg-sunset-500 px-5 py-3 font-bold text-white shadow-pop transition active:translate-y-[2px] active:shadow-none hover:bg-sunset-600;
+  }
+  .pill {
+    @apply inline-flex items-center gap-1 rounded-full px-3 py-1 text-xs font-bold;
+  }
+}
